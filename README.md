@@ -301,6 +301,20 @@ import { Alert } from '@/components/ui/alert';
 <Alert>Mi alerta personalizada</Alert>
 ```
 
+---
+
+## 🤝 Contribuir
+
+Las contribuciones son bienvenidas. Para cambios importantes:
+
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add: nueva característica'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+---
+
 ## 📝 Roadmap
 
 - [ ] Integración con API real
@@ -319,6 +333,25 @@ import { Alert } from '@/components/ui/alert';
 ## 📄 Licencia
 
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
+
+---
+
+## 👥 Autor
+
+**Jhon Cardenas C.**
+
+- GitHub: jhoncardenas11 - (https://github.com/jhoncardenas11)
+- LinkedIn: Jhon Cardenas C. - (https://www.linkedin.com/in/jhoncardenas11/)
+- Email: jhoncardenas.11@gmail.com
+
+---
+
+## 🙏 Agradecimientos
+
+- [shadcn/ui](https://ui.shadcn.com) por los componentes UI
+- [Tailwind CSS](https://tailwindcss.com) por el sistema de diseño
+- [Zustand](https://github.com/pmndrs/zustand) por la gestión de estado
+- [Vite](https://vitejs.dev) por la increíble experiencia de desarrollo
 
 ---
 
