@@ -1,0 +1,25 @@
+// ============================================
+// Variables SCSS - Uso en todo el proyecto
+// ============================================
+// Importar en tus archivos .scss con:
+//   @use '@/styles/variables' as *;
+//   // o con namespace: @use '@/styles/variables' as v; → v.$white
+// ============================================
+
+// Colors
+// Básicos
+$c0: transparent;
+$white: #fff;
+$black: #000;
+
+// Breakpoints
+$b1: 1920px; // Tamaño diseño desktop
+$b2: 1440px;
+$b3: 1366px;
+$b4: 1280px;
+$b5: 1024px;
+$b6: 980px; // BRP para cambio a movil tablet
+$b7: 768px;
+$b8: 640px;
+$b9: 480px; //Tamaño de diseño movil
+$b10: 320px;

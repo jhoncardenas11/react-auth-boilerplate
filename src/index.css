@@ -1,0 +1,3 @@
+/* Tailwind v4 - import en CSS puro para evitar deprecación de Sass @import */
+@import "tailwindcss";
+@import "./styles/global.scss";

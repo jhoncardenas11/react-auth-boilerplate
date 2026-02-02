@@ -1,0 +1,13 @@
+// Punto de entrada para estilos - reexporta variables y mixins
+//
+// Uso en cualquier archivo .scss:
+//   @use '@/styles' as *;
+//   // o con ruta relativa: @use '../styles' as *;
+//
+// Tendrás acceso a:
+//   - Variables: $white, $black, $c0, $b1, $b2, ... $b10
+//   - Mixin: @include respond-to(tablet) { ... }
+//     Breakpoints: desktop, desktop-sm, laptop, tablet, mobile, mobile-sm
+
+@forward "variables";
+@forward "mixins";
